@@ -40,6 +40,14 @@
   --color-yellow-400: var(--yellow-400);
 }
 
+@utility container {
+  @apply w-full max-w-7xl mx-auto px-4 md:px-8;
+}
+
+@utility container-fluid {
+  @apply w-full px-4 md:px-8;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
